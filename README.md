@@ -1,5 +1,9 @@
 # Articles and videos to share
 
+## 01-12-2026
+
+- https://youtu.be/9znOFW6Bvg4?si=6GXSfZFqiTtiszai The Laravel You Know, Written in Rust
+
 ## 22-11-2026
 
 - https://goose-docs.ai/blog/2026/09/16/agentic-state-machines/ Agentic State Machines
