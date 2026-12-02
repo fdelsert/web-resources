@@ -1,5 +1,9 @@
 # Articles and videos to share
 
+## 02-12-2026
+
+- https://youtu.be/952jy1EUOXY?si=jpDKt60Tp4OCN8XI Laravel Go! Yes, Laravel in Go 😅
+
 ## 01-12-2026
 
 - https://youtu.be/9znOFW6Bvg4?si=6GXSfZFqiTtiszai The Laravel You Know, Written in Rust
