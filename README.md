@@ -1,12 +1,16 @@
 # Articles and videos to share
 
+## 06-12-2026
+
+- https://youtu.be/7_6qo7-_U0A L'usine logicielle IA : comment Clever Cloud propulse ses développeurs
+
 ## 02-12-2026
 
-- https://youtu.be/952jy1EUOXY?si=jpDKt60Tp4OCN8XI Laravel Go! Yes, Laravel in Go 😅
+- https://youtu.be/952jy1EUOXY Laravel Go! Yes, Laravel in Go 😅
 
 ## 01-12-2026
 
-- https://youtu.be/9znOFW6Bvg4?si=6GXSfZFqiTtiszai The Laravel You Know, Written in Rust
+- https://youtu.be/9znOFW6Bvg4 The Laravel You Know, Written in Rust
 
 ## 22-11-2026
 
